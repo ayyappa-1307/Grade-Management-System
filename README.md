@@ -1,41 +1,36 @@
-# 🎓 Grade Management System (Java)
+# 📘 Grade Management System (Java)
 
-A **menu-driven Java console application** to manage, analyze, and report student academic performance using core Java concepts.
+## 📌 Project Description
+The **Grade Management System** is a **menu-driven Java console application** that manages and analyzes student academic performance.  
+It allows users to store student marks for multiple subjects, calculate averages, assign grades, identify top performers, and generate comprehensive performance reports.
 
----
-
-## 📌 Overview
-The **Grade Management System** is designed to store student marks for multiple subjects, calculate averages, assign grades, identify top performers, and generate detailed performance reports.  
-It demonstrates strong fundamentals of **Java programming**, including object-oriented design, arrays, ArrayList, and formatted console output.
+This project is designed to demonstrate the practical application of **Java programming fundamentals** such as arrays, ArrayList, object-oriented programming, and formatted output.
 
 ---
 
-## ✨ Features
-- Add student marks with input validation (0–100)
-- View all students in a formatted table
-- Calculate student-wise averages and grades
+## 🎯 Objectives
+- Store student names and marks for multiple subjects
+- Calculate average marks for each student
+- Assign grades based on average performance
+- Display all student records in a tabular format
 - Identify top-performing students
-- Generate detailed performance reports:
-  - Subject-wise averages
-  - Top performers ranking
-  - Grade distribution summary
-- Menu-driven and user-friendly console interface
+- Generate subject-wise and grade-wise performance reports
+- Validate marks input (0–100 range)
 
 ---
 
-## 🛠️ Tech Stack
-- **Language:** Java  
-- **IDE:** Visual Studio Code  
-- **Concepts Used:**
+## 🛠️ Technologies Used
+- **Programming Language:** Java  
+- **Development Tool:** Visual Studio Code (VS Code)  
+- **Core Concepts:**
+  - Arrays and ArrayList
   - Object-Oriented Programming (OOP)
-  - Arrays & ArrayList
-  - Loops and Conditional Statements
-  - Methods and Classes
-  - Formatted Output (`printf`)
+  - Classes and Methods
+  - Conditional Statements
+  - Loops
+  - Menu-driven programming
+  - Formatted console output (`printf`)
 
 ---
 
-## 📂 Project Structure
-Student.java,
-GradeManager.java,
-GradeManagementSystem.java
+## 📁 Project Structure
